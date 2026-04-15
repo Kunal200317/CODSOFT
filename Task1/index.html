@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeMaster</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 16L5 12L9 8M15 8L19 12L15 16M13.5 6L10.5 18" stroke="white" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <span class="logo-text">CodeMaster</span>
+            </a>
+
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#" class="nav-link">Home</a></li>
+                    <li><a href="#" class="nav-link">Courses</a></li>
+                    <li><a href="#" class="nav-link">About</a></li>
+                    <li><a href="#" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#" class="btn btn-primary">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <!-- Left Column -->
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="badge-dot"></span>
+                    New: React 19 Course Available
+                </div>
+
+                <h1 class="hero-title">
+                    Learn <span class="text-gradient">Web Development</span> in 30 Days
+                </h1>
+
+                <p class="hero-description">
+                    Master modern web technologies with hands-on projects, expert mentorship, and a structured
+                    curriculum designed to get you job-ready fast.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-lg">
+                        Get Started
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="icon-right"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <button class="btn btn-outline btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="icon-left"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        Watch Demo
+                    </button>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>15K+</h3>
+                        <p>Students</p>
+                    </div>
+                    <div class="hline"></div>
+                    <div class="stat-item">
+                        <h3>200+</h3>
+                        <p>Lessons</p>
+                    </div>
+                    <div class="hline"></div>
+                    <div class="stat-item">
+                        <h3>4.9<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                                xmlns="http://www.w3.org/2000/svg" style="margin-left:4px; margin-bottom:-2px;">
+                                <path
+                                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                            </svg></h3>
+                        <p>Rating</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="hero-visual">
+                <div class="floating-badge badge-react">
+                    ⚛️ React
+                </div>
+
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <div class="window-title">App.jsx</div>
+                    </div>
+                    <div class="window-body">
+                        <pre><code><span class="keyword">import</span> <span class="lightgreen">React</span> <span class="keyword">from</span> <span class="string">'react'</span>;
+<span class="keyword">import</span> <span class="lightgreen">{ useState } </span><span class="keyword">from</span> <span class="string">'react'</span>;
+
+<span class="keyword">const</span> <span class="method">App</span> = () =&gt; {
+  <span class="keyword">const</span> [<span class="method">count</span>, <span class="method">setCount</span>] = <span class="lightgreen">useState</span>(<span class="number">0</span>);
+
+  <span class="keyword">return</span> (
+    <span class="tag">&lt;div</span> <span class="lightgreen">className</span>=<span class="string">"app"</span><span class="tag">&gt;</span>
+      <span class="tag">&lt;h1&gt;</span>Hello World<span class="tag">&lt;/h1&gt;</span>
+      <span class="tag">&lt;button</span> <span class="lightgreen">onClick</span>={<span class="keyword">()</span> =&gt; <span class="method">setCount</span>(count + <span class="number">1</span>)}<span class="tag">&gt;</span>
+        Count: {count}
+      <span class="tag">&lt;/button&gt;</span>
+    <span class="tag">&lt;/div&gt;</span>
+  );
+};</code></pre>
+                    </div>
+                </div>
+
+                <div class="floating-badge badge-js">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="24" height="24" rx="2" fill="#F7DF1E" />
+                        <path
+                            d="M12.0621 16.7119C12.0621 18.068 13.0487 19.1415 14.7323 19.1415C16.3117 19.1415 17.206 18.1705 17.206 16.7607C17.206 14.881 15.0203 14.5002 14.072 14.0851C13.2017 13.7043 12.8256 13.3429 12.8256 12.6008C12.8256 11.9026 13.4323 11.3996 14.4187 11.3996C15.424 11.3996 15.9366 11.9075 16.2979 12.6106L18.4216 11.1996C17.7527 9.87652 16.3312 9.45166 14.4773 9.45166C12.5936 9.45166 10.6075 10.4574 10.6075 12.7228C10.6075 14.7441 12.6936 15.1152 13.7873 15.5399C14.5881 15.8426 14.9201 16.2283 14.9201 16.8242C14.9201 17.3856 14.4089 17.8152 13.6214 17.8152C12.6693 17.8152 11.9955 17.1561 11.6684 16.5165L9.57388 17.8978C9.61783 17.9613 10.6124 19.5077 12.0621 16.7119Z"
+                            fill="black" />
+                        <path
+                            d="M9.13524 15.5497C9.13524 17.6539 8.08064 18.9966 6.00075 18.9966C4.60438 18.9966 3.73523 18.2398 3.3202 17.2877L5.34162 16.0378C5.55646 16.6335 5.92265 17.1364 6.70381 17.1364C7.4069 17.1364 7.5485 16.6384 7.5485 15.6961V9.6665H9.86311V15.5497H9.13524Z"
+                            fill="black" />
+                    </svg>
+                    JavaScript
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="features-container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose <span class="text-gradient">CodeMaster</span>?</h2>
+                <p class="section-subtitle">Everything you need to go from beginner to professional developer.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Card 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Beginner Friendly</h3>
+                    <p class="feature-desc">Start from zero with our carefully structured curriculum. No prior coding
+                        experience needed.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z">
+                            </path>
+                            <path
+                                d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z">
+                            </path>
+                            <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                            <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Real Projects</h3>
+                    <p class="feature-desc">Build 20+ real-world projects that you can showcase in your portfolio to
+                        impress employers.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="8" r="7"></circle>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Certification</h3>
+                    <p class="feature-desc">Earn industry-recognized certificates upon completion to validate your
+                        skills.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Job Support</h3>
+                    <p class="feature-desc">Get career guidance, resume reviews, and interview prep to land your dream
+                        tech job.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses">
+        <div class="courses-container">
+            <div class="section-header">
+                <h2 class="section-title">Explore Our <span class="text-gradient">Courses</span></h2>
+                <p class="section-subtitle">Comprehensive courses covering the most in-demand web technologies.</p>
+            </div>
+
+            <div class="courses-grid">
+                <!-- Course 1 -->
+                <div class="course-card">
+                    <div class="course-banner bg-coral">
+                        <span class="course-icon">🌐</span>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">HTML & CSS</h3>
+                        <p class="course-desc">Master the fundamentals of web structure and styling.</p>
+                        <div class="course-footer">
+                            <span class="course-meta">42 lessons</span>
+                            <a href="#" class="course-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <div class="course-banner bg-blue">
+                        <span class="course-icon">🎨</span>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">CSS & Tailwind</h3>
+                        <p class="course-desc">Build beautiful responsive layouts with modern CSS.</p>
+                        <div class="course-footer">
+                            <span class="course-meta">38 lessons</span>
+                            <a href="#" class="course-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <div class="course-banner bg-yellow">
+                        <span class="course-icon">⚡</span>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">JavaScript</h3>
+                        <p class="course-desc">Learn the language of the web from basics to advanced.</p>
+                        <div class="course-footer">
+                            <span class="course-meta">65 lessons</span>
+                            <a href="#" class="course-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="course-card">
+                    <div class="course-banner bg-light-purple">
+                        <span class="course-icon react-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M11.9994 21C5.66953 21 0.457031 16.9691 0.457031 11.9972C0.457031 7.02534 5.66953 2.99438 11.9994 2.99438C18.3293 2.99438 23.5418 7.02534 23.5418 11.9972C23.5418 16.9691 18.3293 21 11.9994 21ZM11.9994 4.54583C6.46743 4.54583 1.95478 7.89204 1.95478 11.9972C1.95478 16.1023 6.46743 19.4485 11.9994 19.4485C17.5314 19.4485 22.0441 16.1023 22.0441 11.9972C22.0441 7.89204 17.5314 4.54583 11.9994 4.54583Z"
+                                    fill="white" />
+                                <path
+                                    d="M12.0001 21.0003C5.67027 21.0003 0.457764 16.9694 0.457764 11.9975C0.457764 7.02562 5.67027 2.99463 12.0001 2.99463C18.33 2.99463 23.5425 7.02562 23.5425 11.9975C23.5425 16.9694 18.33 21.0003 12.0001 21.0003ZM12.0001 4.54608C6.46816 4.54608 1.95551 7.8923 1.95551 11.9975C1.95551 16.1026 6.46816 19.4488 12.0001 19.4488C17.5321 19.4488 22.0448 16.1026 22.0448 11.9975C22.0448 7.8923 17.5321 4.54608 12.0001 4.54608Z"
+                                    fill="white" transform="rotate(60 12.0001 11.9975)" />
+                                <path
+                                    d="M12.0001 21.0003C5.67027 21.0003 0.457764 16.9694 0.457764 11.9975C0.457764 7.02562 5.67027 2.99463 12.0001 2.99463C18.33 2.99463 23.5425 7.02562 23.5425 11.9975C23.5425 16.9694 18.33 21.0003 12.0001 21.0003ZM12.0001 4.54608C6.46816 4.54608 1.95551 7.8923 1.95551 11.9975C1.95551 16.1026 6.46816 19.4488 12.0001 19.4488C17.5321 19.4488 22.0448 16.1026 22.0448 11.9975C22.0448 7.8923 17.5321 4.54608 12.0001 4.54608Z"
+                                    fill="white" transform="rotate(-60 12.0001 11.9975)" />
+                                <circle cx="12.0001" cy="11.9971" r="2.28571" fill="white" />
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">React</h3>
+                        <p class="course-desc">Build dynamic user interfaces with the most popular library.</p>
+                        <div class="course-footer">
+                            <span class="course-meta">55 lessons</span>
+                            <a href="#" class="course-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="testimonials-container">
+            <div class="section-header">
+                <h2 class="section-title">What Our <span class="text-gradient">Students</span> Say</h2>
+                <p class="section-subtitle">Join thousands of satisfied learners who've transformed their careers.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">"CodeMaster transformed my career. I went from knowing nothing about
+                        code to landing a job at Google in just 8 months!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar bg-purple">SC</div>
+                        <div class="author-info">
+                            <h4 class="author-name">Sarah Chen</h4>
+                            <p class="author-role">Frontend Developer at Google</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">"The project-based approach made all the difference. I actually built
+                        things instead of just watching tutorials endlessly."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar bg-purple">JW</div>
+                        <div class="author-info">
+                            <h4 class="author-name">James Wilson</h4>
+                            <p class="author-role">Full-Stack Engineer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">"Best investment I've ever made. The community support and mentorship
+                        helped me grow faster than I imagined possible."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar bg-purple">PP</div>
+                        <div class="author-info">
+                            <h4 class="author-name">Priya Patel</h4>
+                            <p class="author-role">Freelance Web Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <div class="pricing-container">
+            <div class="section-header">
+                <h2 class="section-title">Simple, Transparent <span class="text-gradient">Pricing</span></h2>
+                <p class="section-subtitle">Choose the plan that fits your learning goals. No hidden fees.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Basic Plan -->
+                <div class="pricing-card">
+                    <h3 class="plan-name">Basic</h3>
+                    <div class="plan-price">Free</div>
+                    <p class="plan-desc">Perfect for exploring and getting started.</p>
+                    <ul class="plan-features">
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> 5 Free Courses</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Community Access</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Basic Projects</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Email Support</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary btn-block">Start Free</a>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3 class="plan-name">Pro</h3>
+                    <div class="plan-price">$29<span class="price-period">/mo</span></div>
+                    <p class="plan-desc">Everything you need to become job-ready.</p>
+                    <ul class="plan-features">
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> All 50+ Courses</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> 1-on-1 Mentorship</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Real-World Projects</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Certificate of Completion</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Priority Support</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block">Get Pro</a>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="pricing-card">
+                    <h3 class="plan-name">Premium</h3>
+                    <div class="plan-price">$59<span class="price-period">/mo</span></div>
+                    <p class="plan-desc">For serious learners seeking the full experience.</p>
+                    <ul class="plan-features">
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Everything in Pro</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Career Coaching</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Job Placement Support</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Lifetime Access</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Private Slack Group</li>
+                        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="check-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Weekly Live Sessions</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary btn-block">Go Premium</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-box">
+                <!-- Background decorative circles -->
+                <div class="cta-circle cta-circle-1"></div>
+                <div class="cta-circle cta-circle-2"></div>
+
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Start Your Coding Journey?</h2>
+                    <p class="cta-desc">Join 15,000+ students already learning with CodeMaster. Start for free today.
+                    </p>
+
+                    <form class="cta-form">
+                        <input type="email" placeholder="Enter your email" class="cta-input" required>
+                        <button type="submit" class="btn cta-btn">
+                            Enroll Now
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                style="margin-left: 0.25rem;">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-col brand-col">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-icon">&lt;/&gt;</span>
+                        <span class="logo-text">CodeMaster</span>
+                    </a>
+                    <p class="footer-desc">Empowering the next generation of developers with world-class online
+                        education.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z">
+                                </path>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links Columns -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press Kit</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Tutorials</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="contact-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            hello@codemaster.com
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="contact-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                            +1 (555) 123-4567
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="contact-icon"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            San Francisco, CA
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="footer-bottom">
+        <p>&copy; 2026 CodeMaster. All rights reserved.</p>
+        <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
